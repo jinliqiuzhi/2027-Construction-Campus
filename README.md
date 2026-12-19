@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的建筑工程方向的校招岗位（含工程管理、建筑规划设计与物业开发岗位），共 200 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_construction_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,15 +50,22 @@
 
 ## 目录
 
-- [工程管理](#工程管理)（127）
-- [建筑/规划设计](#建筑规划设计)（58）
-- [物业管理](#物业管理)（12）
+- [工程管理](#工程管理)（129）
+- [建筑/规划设计](#建筑规划设计)（51）
+- [物业管理](#物业管理)（17）
 - [房地产规划开发](#房地产规划开发)（3）
 
 ## 工程管理
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中国天辰工程 | 施工计划工程师(000709) | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215175.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 中国天辰工程 | 安全管理工程师(000733) | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215176.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 中国天辰工程 | 质量管理工程师(000717) | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215177.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 中国天辰工程 | 合同管理工程师(000723) | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215178.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 中国天辰工程 | 进度控制工程师(000724) | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215179.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 达州兴川能源 | 工程管理岗 | 达州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215447.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 达州兴川能源 | 工程管理岗 | 达州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215361.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中邮通建设咨询 | 全过程工程咨询师（全国） | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213569.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中邮通建设咨询 | 项目管理师-土建方向（全国） | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213571.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中邮通建设咨询 | 项目管理师-电气自动化方向（全国） | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213572.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
@@ -66,6 +73,7 @@
 | 中邮通建设咨询 | 项目管理师-结构工程方向（全国） | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中交长江水利工程 | 2027届校招中交长江（重庆）水利工程有限公司项目现场技术员(J49548) | 重庆 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214248.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中国中材海外科技发展 | 工程项目助理 | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213169.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 中国成达工程 | 费用控制工程师(000969) | 成都 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1215172.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 电投生物质能源 | 工程技术岗 | 吉林、长春 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 电投生物质能源 | 工程技术岗 | 吉林、长春 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211432.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中交物业服务集团有限公司敦化分公司 | 2027届校招中交发展“交佼者”-工程方向(J49387) | 延边朝鲜族自治州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209788.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
@@ -180,12 +188,6 @@
 | 中冶天工集团 | 机电技术岗 | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172566.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 泰康 | 之家-项目管理中心-不动产土建工程师岗【2027届】(J90929) | 深圳、成都、南通 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 泰康 | 之家-项目管理中心-不动产机电工程师岗【2027届】(J90928) | 南通、深圳、成都 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173119.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
-| 泰康 | 之家-项目管理中心-不动产综合管理岗【2027届】(J90927) | 北京、南通、深圳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173118.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
-| 泰康 | 之家-总部-不动产成本数据分析【2027届】(J90925) | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173116.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
-| 泰康 | 之家-总部-不动产质量安全管理【2027届】(J90924) | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173115.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
-| 杭州锦江集团 | 未来星计划管培生（工程方向） | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173041.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
-| 哈尔滨锅炉厂 | 项目经理 | 哈尔滨 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
-| 中建集成科技 | 中建八局海外公司2027届建筑相关专业校招生 | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172539.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 
 ## 建筑/规划设计
 
@@ -239,22 +241,20 @@
 | 中国城市发展规划设计咨询 | 助理规划师 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1182965.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
 | 中国城市发展规划设计咨询 | 助理建筑师 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1182964.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
 | 中交第二公路勘察设计研究院 | 2027届校招中交二公院隧道工程研发工程师（高性能材料方向）(J49415) | 武汉 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175387.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
-| 河南中核五院研究设计 | 电气设计师(J31611) | 郑州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176013.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
-| 河南中核五院研究设计 | 结构设计师(J31608) | — | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176025.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
-| 河南中核五院研究设计 | 结构设计师(J31608) | — | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176016.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
-| 河南中核五院研究设计 | 电气设计师(J31607) | — | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176026.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
-| 河南中核五院研究设计 | 电气设计师(J31607) | — | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176017.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
 | 金建工程设计 | 水利水电设计师 | 烟台 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175305.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
 | 中国建筑标准设计研究院 | 电气工程师（校招） | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1172666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
 | 中冶天工集团 | 机电技术岗 | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172552.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
-| 深圳市城市规划设计研究院 | 【2027届校招】规划设计类（海南）(J11165) | 海口 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171844.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
-| 新疆兵团勘测设计院集团 | 道路规划设计 | 乌鲁木齐 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172898.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%BB%BA%E7%AD%91%2F%E8%A7%84%E5%88%92%E8%AE%BE%E8%AE%A1) |
 
 ## 物业管理
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 中海物业 | 运营管理岗(J16164) | 深圳 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214420.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
+| 儒意电影 | 运维工程师（呼和浩特） | 呼和浩特 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
+| 儒意电影 | 运维工程师（绵阳） | 绵阳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216683.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
+| 融创服务 | 上海城市公司-融誉生 | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216024.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
+| 融创中国 | 上海城市公司 | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216595.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
+| 中海物业 | 运营管理岗（深圳）-总部(J16164) | 深圳 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214420.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
+| 中海物业管理 | 运营管理岗(J16164) | 深圳 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1215156.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
 | 保利物业 | 工程管理岗（物业公司-晋陕）-秋招(J29927) | 西安 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201439.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
 | 中国保利 | 工程管理岗（物业公司-晋陕）-秋招(J29927) | 西安 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201438.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
 | 中海物业 | 工程管理岗（南宁）(J16147) | 南宁 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192507.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E7%89%A9%E4%B8%9A%E7%AE%A1%E7%90%86) |
