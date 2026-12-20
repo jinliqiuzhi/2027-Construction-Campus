@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的建筑工程方向的校招岗位（含工程管理、建筑规划设计与物业开发岗位），共 200 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_construction_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -98,6 +98,7 @@
 | 中建六局第七建设 | 测量管理岗 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中建六局第七建设 | 测量管理岗 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201651.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中建六局第七建设 | 质量管理岗 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
+| 北京市建筑装饰设计工程 | 技术员（2027应届毕业生） | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1217003.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 运达股份 | 测绘工程师 | 南京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中国东方电气集团 | 项目管理 | 杭州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201774.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中国东方电气集团 | 项目管理 | 杭州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
@@ -187,7 +188,6 @@
 | 北京航天华盛科贸发展 | 项目管理 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171940.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 中冶天工集团 | 机电技术岗 | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172566.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 | 泰康 | 之家-项目管理中心-不动产土建工程师岗【2027届】(J90929) | 深圳、成都、南通 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
-| 泰康 | 之家-项目管理中心-不动产机电工程师岗【2027届】(J90928) | 南通、深圳、成都 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173119.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_construction_campus&utm_content=%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86) |
 
 ## 建筑/规划设计
 
