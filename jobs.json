@@ -1,7 +1,552 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218282,
+      "title": "中交疏浚2027届总部直选生校园招聘(J49578)",
+      "company": "中交疏浚（集团）股份有限公司",
+      "brand": "中交疏浚",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://ccccltd.zhiye.com/campus/detail?jobAdId=3cf58c86-22a7-40b7-86cf-8bf293226814",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "其他房地产职位",
+      "category_l3": "其他房地产职位",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "法律英语",
+        "工学",
+        "海洋工程类"
+      ],
+      "graduation_requirement": "中交疏浚2027届总部直选生校园招聘(J49578)",
+      "major_requirement": "专业为财务、法律、水利工程、海洋工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T09:46:41",
+      "first_seen_at": "2026-12-21T20:05:35.813287",
+      "last_seen_at": "2026-12-21T20:08:59.407903"
+    },
+    {
+      "id": 1217775,
+      "title": "工程技术岗",
+      "company": "电投生物质能源（吉林）有限公司",
+      "brand": "电投生物质能源",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232417458525309068",
+      "status": "open",
+      "cities": [
+        "吉林",
+        "长春"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "吉林"
+        },
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "长春"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": "施工员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T09:00:00",
+      "first_seen_at": "2026-12-21T19:24:56.844609",
+      "last_seen_at": "2026-12-21T19:37:14.197906"
+    },
+    {
+      "id": 1217701,
+      "title": "工程技术岗",
+      "company": "电投生物质能源（吉林）有限公司",
+      "brand": "电投生物质能源",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232417458525309068",
+      "status": "open",
+      "cities": [
+        "吉林",
+        "长春"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "吉林"
+        },
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "长春"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": "施工员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T09:00:00",
+      "first_seen_at": "2026-12-21T19:21:42.334429",
+      "last_seen_at": "2026-12-21T19:43:16.755199"
+    },
+    {
+      "id": 1217872,
+      "title": "光电信息工艺设计岗(J14393)",
+      "company": "中国五洲工程设计集团有限公司",
+      "brand": "中国五洲工程设计集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232406722013042686",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "建筑/规划设计",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "微电子科学与工程",
+        "光电信息科学与工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "国家一类重点院校，硕士及以上学历，电子信息类（微电子科学与工程、光电信息科学与工程、微电子技术、通信工程）等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "光电、信息化专业知识",
+        "AutoCAD",
+        "office办公等设计绘图和办公软件"
+      ],
+      "posted_at": "2026-12-21T07:12:59",
+      "first_seen_at": "2026-12-21T19:27:43.213874",
+      "last_seen_at": "2026-12-21T19:29:24.347912"
+    },
+    {
+      "id": 1217874,
+      "title": "电气工程设计岗(J14406)",
+      "company": "中国五洲工程设计集团有限公司",
+      "brand": "中国五洲工程设计集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232405927074994174",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "建筑/规划设计",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "建筑电气与智能化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "国家一类重点院校，需求专业：电气工程、电气工程及其自动化、建筑电气与智能化等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "相关设计软件"
+      ],
+      "posted_at": "2026-12-21T07:04:54",
+      "first_seen_at": "2026-12-21T19:27:43.213874",
+      "last_seen_at": "2026-12-21T19:29:15.838271"
+    },
+    {
+      "id": 1218829,
+      "title": "医疗后勤运营岗",
+      "company": "中国环球租赁有限公司",
+      "brand": "中国环球租赁",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Lf9TSnLKvs3aKhqQeqj1G.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232374102592063630",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "物业管理",
+      "category_l3": "物业管理员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "工商管理",
+        "物业管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "经管类（物业管理、项目管理、工商管理、供应链管理等）相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "接待业主咨询",
+        "处理投诉",
+        "情绪控制与冲突化解能力"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T20:57:49.487074"
+    },
+    {
+      "id": 1217279,
+      "title": "工程管理岗",
+      "company": "中远海运（广州）有限公司",
+      "brand": "中远海运",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232405778764400784",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": "工程监理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "建筑电气与智能化",
+        "工程管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "大学本科及以上学历，工程管理、建筑电气与智能化、机电工程等工程类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 11000,
+      "salary_max": 15000,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:06:03.131071",
+      "last_seen_at": "2026-12-21T20:38:34.701000"
+    },
+    {
+      "id": 1217278,
+      "title": "工程检测岗",
+      "company": "中远海运（广州）有限公司",
+      "brand": "中远海运",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232406737397749758",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": "工程检测员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "土木工程",
+        "港口航道与海岸工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "大学本科及以上学历，土木工程、港口航道与海岸工程、结构工程、岩土工程等工程类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 11000,
+      "salary_max": 15000,
+      "skills": [
+        "日常办公软件",
+        "所持证专业试验操作流程",
+        "水运工程监理等工作流程"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:06:03.131071",
+      "last_seen_at": "2026-12-21T20:38:23.079577"
+    },
+    {
+      "id": 1217277,
+      "title": "设备管理岗",
+      "company": "中远海运（广州）有限公司",
+      "brand": "中远海运",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232407087420803214",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "物业管理",
+      "category_l3": "综合维修工",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "机械设计制造及其自动化",
+        "电气工程及其自动化",
+        "建筑电气与智能化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "大学本科及以上学历，建筑电气与智能化、电气工程及其自动化、机械设计制造及其自动化、暖通空调等相关专业毕业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 11000,
+      "salary_max": 15000,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:06:03.131071",
+      "last_seen_at": "2026-12-21T20:38:29.360788"
+    },
+    {
+      "id": 1218930,
+      "title": "项目试验检测",
+      "company": "浙江交工集团股份有限公司",
+      "brand": "浙江交工集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/35OWRO2hMwsO2vjqmf1PygqE.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232275493800380563",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": "工程检测员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "无机非金属材料工程"
+      ],
+      "graduation_requirement": "应届毕业生：党员、具有学生会、社团、社会实践、校外实习经验者优先。",
+      "major_requirement": "道路工程材料、无机非金属材料等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 13000,
+      "skills": [],
+      "posted_at": "2026-12-19T16:00:17",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:16:32.634098"
+    },
     {
       "id": 1216681,
       "title": "运维工程师（呼和浩特）",
@@ -58,7 +603,7 @@
       ],
       "posted_at": "2026-12-18T09:54:10",
       "first_seen_at": "2026-12-18T22:02:36.891200",
-      "last_seen_at": "2026-12-20T22:02:45.577211"
+      "last_seen_at": "2026-12-21T22:03:09.320678"
     },
     {
       "id": 1216683,
@@ -115,14 +660,14 @@
       ],
       "posted_at": "2026-12-18T09:49:20",
       "first_seen_at": "2026-12-18T22:02:36.891200",
-      "last_seen_at": "2026-12-20T22:02:45.577211"
+      "last_seen_at": "2026-12-21T22:03:09.320678"
     },
     {
       "id": 1215175,
       "title": "施工计划工程师(000709)",
       "company": "中国天辰工程有限公司",
       "brand": "中国天辰工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aE5eQqYwUEdXOBP2IhJqB.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2zUmU71d4HmUDPkPySjfmy.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231972178478766088",
       "status": "open",
@@ -170,14 +715,14 @@
       ],
       "posted_at": "2026-12-18T07:16:14",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1215176,
       "title": "安全管理工程师(000733)",
       "company": "中国天辰工程有限公司",
       "brand": "中国天辰工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aE5eQqYwUEdXOBP2IhJqB.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2zUmU71d4HmUDPkPySjfmy.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231972088016017416",
       "status": "open",
@@ -225,14 +770,14 @@
       ],
       "posted_at": "2026-12-18T07:15:22",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1215177,
       "title": "质量管理工程师(000717)",
       "company": "中国天辰工程有限公司",
       "brand": "中国天辰工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aE5eQqYwUEdXOBP2IhJqB.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2zUmU71d4HmUDPkPySjfmy.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231971234676476048",
       "status": "open",
@@ -282,14 +827,14 @@
       ],
       "posted_at": "2026-12-18T07:07:04",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1215178,
       "title": "合同管理工程师(000723)",
       "company": "中国天辰工程有限公司",
       "brand": "中国天辰工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aE5eQqYwUEdXOBP2IhJqB.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2zUmU71d4HmUDPkPySjfmy.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231970999006922896",
       "status": "open",
@@ -338,14 +883,14 @@
       ],
       "posted_at": "2026-12-18T07:04:42",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1215179,
       "title": "进度控制工程师(000724)",
       "company": "中国天辰工程有限公司",
       "brand": "中国天辰工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aE5eQqYwUEdXOBP2IhJqB.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2zUmU71d4HmUDPkPySjfmy.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231970940940978319",
       "status": "open",
@@ -394,7 +939,7 @@
       ],
       "posted_at": "2026-12-18T07:04:08",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1216024,
@@ -458,7 +1003,7 @@
       ],
       "posted_at": "2026-12-17T18:40:32",
       "first_seen_at": "2026-12-18T20:28:45.195712",
-      "last_seen_at": "2026-12-20T20:52:56.889408"
+      "last_seen_at": "2026-12-21T20:41:10.917222"
     },
     {
       "id": 1216595,
@@ -515,7 +1060,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T21:28:20.824535",
-      "last_seen_at": "2026-12-20T21:11:17.767090"
+      "last_seen_at": "2026-12-21T20:55:17.391213"
     },
     {
       "id": 1215447,
@@ -562,7 +1107,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1215361,
@@ -609,7 +1154,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1214420,
@@ -670,7 +1215,7 @@
       ],
       "posted_at": "2026-12-17T11:28:28",
       "first_seen_at": "2026-12-17T20:18:52.821875",
-      "last_seen_at": "2026-12-20T20:27:05.319199"
+      "last_seen_at": "2026-12-21T20:30:37.256264"
     },
     {
       "id": 1215156,
@@ -732,7 +1277,7 @@
       ],
       "posted_at": "2026-12-17T11:27:43",
       "first_seen_at": "2026-12-18T19:06:52.226174",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1213569,
@@ -790,7 +1335,7 @@
       ],
       "posted_at": "2026-12-17T03:09:52",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1213571,
@@ -833,7 +1378,7 @@
       ],
       "posted_at": "2026-12-17T03:09:08",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1213572,
@@ -882,7 +1427,7 @@
       ],
       "posted_at": "2026-12-17T03:08:52",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1213573,
@@ -923,7 +1468,7 @@
       "skills": [],
       "posted_at": "2026-12-17T03:08:06",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1213574,
@@ -964,14 +1509,14 @@
       "skills": [],
       "posted_at": "2026-12-17T03:07:39",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1214248,
       "title": "2027届校招中交长江（重庆）水利工程有限公司项目现场技术员(J49548)",
       "company": "中交长江（重庆）水利工程有限公司",
       "brand": "中交长江水利工程",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1020,7 +1565,7 @@
       ],
       "posted_at": "2026-12-17T02:36:00",
       "first_seen_at": "2026-12-17T19:58:13.167047",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1213169,
@@ -1076,14 +1621,14 @@
       ],
       "posted_at": "2026-12-17T00:38:55",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-20T19:07:28.392779"
+      "last_seen_at": "2026-12-21T19:06:27.095278"
     },
     {
       "id": 1215172,
       "title": "费用控制工程师(000969)",
       "company": "中国成达工程有限公司",
       "brand": "中国成达工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3sNM8GxwwTw3tvZ3R2IjGR0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42eaPK2SD3O23mMzsO1gQ4Zd.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231862083065481230",
       "status": "open",
@@ -1134,7 +1679,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1213214,
@@ -1191,14 +1736,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:07:18.694292",
-      "last_seen_at": "2026-12-20T19:07:50.693457"
+      "last_seen_at": "2026-12-21T19:07:59.413136"
     },
     {
       "id": 1213176,
       "title": "2027届应届生 暖通/电气/管道/内装/安全工程师（大健康事业部）",
       "company": "中国电子系统工程第二建设有限公司",
       "brand": "中国电子系统工程第二建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gi2xr4u3RXa13hRCx4newgv.png",
       "company_tags": [
         "soe"
       ],
@@ -1251,7 +1796,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:06:10.376552",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1213143,
@@ -1310,120 +1855,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:05:05.347566",
-      "last_seen_at": "2026-12-20T19:06:28.451678"
-    },
-    {
-      "id": 1211475,
-      "title": "工程技术岗",
-      "company": "电投生物质能源（吉林）有限公司",
-      "brand": "电投生物质能源",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231656087491708183",
-      "status": "open",
-      "cities": [
-        "吉林",
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "吉林"
-        },
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-16T04:00:00",
-      "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
-    },
-    {
-      "id": 1211432,
-      "title": "工程技术岗",
-      "company": "电投生物质能源（吉林）有限公司",
-      "brand": "电投生物质能源",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231656087491708183",
-      "status": "open",
-      "cities": [
-        "吉林",
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "吉林"
-        },
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "施工员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-16T04:00:00",
-      "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:05:08.707749"
     },
     {
       "id": 1208654,
       "title": "暖通工程师",
       "company": "中国成达工程有限公司",
       "brand": "中国成达工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3sNM8GxwwTw3tvZ3R2IjGR0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42eaPK2SD3O23mMzsO1gQ4Zd.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231530499661628698",
       "status": "open",
@@ -1474,14 +1913,14 @@
       ],
       "posted_at": "2026-12-15T06:08:04",
       "first_seen_at": "2026-12-15T19:09:43.147961",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1209788,
       "title": "2027届校招中交发展“交佼者”-工程方向(J49387)",
       "company": "中交物业服务集团有限公司敦化分公司",
       "brand": "中交物业服务集团有限公司敦化分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1532,14 +1971,14 @@
       ],
       "posted_at": "2026-12-15T02:32:25",
       "first_seen_at": "2026-12-15T20:17:07.463398",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1209789,
       "title": "2027届校招中交发展“交佼者\"-造价经营方向(J49513)",
       "company": "中交物业服务集团有限公司敦化分公司",
       "brand": "中交物业服务集团有限公司敦化分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1592,7 +2031,7 @@
       ],
       "posted_at": "2026-12-15T02:24:45",
       "first_seen_at": "2026-12-15T20:17:07.463398",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1207856,
@@ -1655,7 +2094,7 @@
       ],
       "posted_at": "2026-12-14T08:15:09",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1206636,
@@ -1712,7 +2151,7 @@
       ],
       "posted_at": "2026-12-14T03:39:20",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1209005,
@@ -1763,7 +2202,7 @@
       ],
       "posted_at": "2026-12-14T02:45:15",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1207203,
@@ -1844,7 +2283,7 @@
       "skills": [],
       "posted_at": "2026-12-14T01:21:36",
       "first_seen_at": "2026-12-14T20:05:18.623801",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1206861,
@@ -1901,7 +2340,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:25:13.844280",
-      "last_seen_at": "2026-12-20T19:25:05.557425"
+      "last_seen_at": "2026-12-21T19:25:16.254882"
     },
     {
       "id": 1206653,
@@ -1960,7 +2399,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:20:12.211741",
-      "last_seen_at": "2026-12-20T19:20:12.303644"
+      "last_seen_at": "2026-12-21T19:20:28.424455"
     },
     {
       "id": 1206652,
@@ -2017,7 +2456,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:20:12.211741",
-      "last_seen_at": "2026-12-20T19:20:12.303644"
+      "last_seen_at": "2026-12-21T19:20:28.424455"
     },
     {
       "id": 1206316,
@@ -2064,7 +2503,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:17.030348",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1206311,
@@ -2112,7 +2551,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:17.030348",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1206308,
@@ -2149,7 +2588,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:17.030348",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1205389,
@@ -2214,7 +2653,7 @@
       ],
       "posted_at": "2026-12-10T18:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1205388,
@@ -2268,7 +2707,7 @@
       "skills": [],
       "posted_at": "2026-12-10T18:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1205386,
@@ -2340,14 +2779,14 @@
       ],
       "posted_at": "2026-12-10T18:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1205142,
       "title": "中建交通2027届“星海”计划校园招聘",
       "company": "中建交通",
       "brand": "中建交通",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://job.cscec8b.com.cn/recruitment/job/detail/id/2821",
       "status": "open",
@@ -2404,7 +2843,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:55:36.966200",
-      "last_seen_at": "2026-12-20T19:30:53.868577"
+      "last_seen_at": "2026-12-21T20:39:01.893290"
     },
     {
       "id": 1204422,
@@ -2458,7 +2897,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:43:50.946488",
-      "last_seen_at": "2026-12-20T20:54:23.836604"
+      "last_seen_at": "2026-12-21T20:48:23.064834"
     },
     {
       "id": 1204252,
@@ -2500,7 +2939,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:30:02.600329",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1204209,
@@ -2542,7 +2981,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:28:28.725375",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1201971,
@@ -2593,7 +3032,7 @@
       ],
       "posted_at": "2026-12-10T09:02:53",
       "first_seen_at": "2026-12-10T19:30:51.840929",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1201948,
@@ -2644,14 +3083,14 @@
       ],
       "posted_at": "2026-12-10T09:02:53",
       "first_seen_at": "2026-12-10T19:29:18.823184",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1201898,
       "title": "技术管理岗",
       "company": "中建六局第七建设有限公司",
       "brand": "中建六局第七建设",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WmHdO47Wqi1Td5cI1I67Ae.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -2722,14 +3161,14 @@
       "skills": [],
       "posted_at": "2026-12-10T07:02:38",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1201650,
       "title": "技术管理岗",
       "company": "中建六局第七建设有限公司",
       "brand": "中建六局第七建设",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WmHdO47Wqi1Td5cI1I67Ae.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230811148591563910",
       "status": "open",
@@ -2798,14 +3237,14 @@
       "skills": [],
       "posted_at": "2026-12-10T07:02:38",
       "first_seen_at": "2026-12-10T19:08:11.453172",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1201899,
       "title": "测量管理岗",
       "company": "中建六局第七建设有限公司",
       "brand": "中建六局第七建设",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WmHdO47Wqi1Td5cI1I67Ae.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -2877,14 +3316,14 @@
       "skills": [],
       "posted_at": "2026-12-10T07:00:55",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1201651,
       "title": "测量管理岗",
       "company": "中建六局第七建设有限公司",
       "brand": "中建六局第七建设",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WmHdO47Wqi1Td5cI1I67Ae.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230810981003957270",
       "status": "open",
@@ -2954,14 +3393,14 @@
       "skills": [],
       "posted_at": "2026-12-10T07:00:55",
       "first_seen_at": "2026-12-10T19:08:11.453172",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1201900,
       "title": "质量管理岗",
       "company": "中建六局第七建设有限公司",
       "brand": "中建六局第七建设",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WmHdO47Wqi1Td5cI1I67Ae.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -3032,59 +3471,7 @@
       "skills": [],
       "posted_at": "2026-12-10T06:52:39",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
-    },
-    {
-      "id": 1217003,
-      "title": "技术员（2027应届毕业生）",
-      "company": "北京市建筑装饰设计工程有限公司",
-      "brand": "北京市建筑装饰设计工程",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230779031379772584",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "施工员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "土木工程",
-        "建筑电气与智能化",
-        "智能建造",
-        "工程管理"
-      ],
-      "graduation_requirement": "技术员（2027应届毕业生）",
-      "major_requirement": "土木工程、工程管理、智能建造、建筑电气与智能化专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-10T01:43:42",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1202066,
@@ -3150,7 +3537,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:40:51.815474",
-      "last_seen_at": "2026-12-20T20:30:49.309652"
+      "last_seen_at": "2026-12-21T20:21:15.745123"
     },
     {
       "id": 1202064,
@@ -3214,14 +3601,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:40:51.815474",
-      "last_seen_at": "2026-12-20T20:30:49.309652"
+      "last_seen_at": "2026-12-21T20:21:15.745123"
     },
     {
       "id": 1201918,
       "title": "工程设计岗（暖通设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -3269,7 +3656,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1201774,
@@ -3326,7 +3713,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:14:16.188951",
-      "last_seen_at": "2026-12-20T19:11:23.342156"
+      "last_seen_at": "2026-12-21T19:11:30.698331"
     },
     {
       "id": 1201705,
@@ -3384,7 +3771,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:11:29.546462",
-      "last_seen_at": "2026-12-20T19:09:41.512419"
+      "last_seen_at": "2026-12-21T19:09:52.175435"
     },
     {
       "id": 1201703,
@@ -3442,7 +3829,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:11:23.104169",
-      "last_seen_at": "2026-12-20T19:09:34.308793"
+      "last_seen_at": "2026-12-21T19:09:43.814483"
     },
     {
       "id": 1201698,
@@ -3499,14 +3886,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:10:56.628755",
-      "last_seen_at": "2026-12-20T19:09:04.105052"
+      "last_seen_at": "2026-12-21T19:09:11.693536"
     },
     {
       "id": 1201661,
       "title": "工程设计岗（工艺设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230778462380491912",
       "status": "open",
@@ -3553,14 +3940,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:08:11.453172",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1201660,
       "title": "工程设计岗（暖通设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230778567254869128",
       "status": "open",
@@ -3606,7 +3993,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:08:11.453172",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1201642,
@@ -3658,7 +4045,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:07:53.325834",
-      "last_seen_at": "2026-12-20T19:07:28.392779"
+      "last_seen_at": "2026-12-21T19:06:27.095278"
     },
     {
       "id": 1201439,
@@ -3711,7 +4098,7 @@
       ],
       "posted_at": "2026-12-09T06:59:46",
       "first_seen_at": "2026-12-09T22:10:31.467708",
-      "last_seen_at": "2026-12-20T22:02:22.196096"
+      "last_seen_at": "2026-12-21T22:03:33.721475"
     },
     {
       "id": 1201438,
@@ -3764,14 +4151,14 @@
       ],
       "posted_at": "2026-12-09T06:59:46",
       "first_seen_at": "2026-12-09T22:10:18.175143",
-      "last_seen_at": "2026-12-20T22:02:24.386104"
+      "last_seen_at": "2026-12-21T22:03:14.143044"
     },
     {
       "id": 1200679,
       "title": "2027届校招港湾院设计所项目负责人(J49488)",
       "company": "中交上海港湾工程设计研究院有限公司",
       "brand": "中交上海港湾工程设计研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3819,14 +4206,14 @@
       ],
       "posted_at": "2026-12-09T01:31:40",
       "first_seen_at": "2026-12-09T20:56:50.452255",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1199479,
       "title": "总图设计",
       "company": "中国电建集团海南电力设计研究院有限公司",
       "brand": "中国电建",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KrSe1GBOGu3iYy0Ir5Zib.png",
       "company_tags": [
         "soe"
       ],
@@ -3871,14 +4258,14 @@
       ],
       "posted_at": "2026-12-09T01:11:13",
       "first_seen_at": "2026-12-09T19:35:17.389378",
-      "last_seen_at": "2026-12-20T19:25:11.484318"
+      "last_seen_at": "2026-12-21T19:25:22.182382"
     },
     {
       "id": 1199217,
       "title": "总图设计",
       "company": "中国电建集团海南电力设计研究院有限公司",
       "brand": "中国电建",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KrSe1GBOGu3iYy0Ir5Zib.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3924,14 +4311,14 @@
       ],
       "posted_at": "2026-12-09T01:11:13",
       "first_seen_at": "2026-12-09T19:27:01.980134",
-      "last_seen_at": "2026-12-20T19:20:12.303644"
+      "last_seen_at": "2026-12-21T19:20:28.424455"
     },
     {
       "id": 1199482,
       "title": "建筑设计",
       "company": "中国电建集团海南电力设计研究院有限公司",
       "brand": "中国电建",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KrSe1GBOGu3iYy0Ir5Zib.png",
       "company_tags": [
         "soe"
       ],
@@ -3968,14 +4355,14 @@
       ],
       "posted_at": "2026-12-09T01:09:54",
       "first_seen_at": "2026-12-09T19:35:17.389378",
-      "last_seen_at": "2026-12-20T19:25:11.484318"
+      "last_seen_at": "2026-12-21T19:25:22.182382"
     },
     {
       "id": 1199222,
       "title": "建筑设计",
       "company": "中国电建集团海南电力设计研究院有限公司",
       "brand": "中国电建",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KrSe1GBOGu3iYy0Ir5Zib.png",
       "company_tags": [
         "soe",
         "listed"
@@ -4013,14 +4400,14 @@
       ],
       "posted_at": "2026-12-09T01:09:54",
       "first_seen_at": "2026-12-09T19:27:01.980134",
-      "last_seen_at": "2026-12-20T19:20:12.303644"
+      "last_seen_at": "2026-12-21T19:20:28.424455"
     },
     {
       "id": 1200281,
       "title": "【27年度秋招】工程管理（研发中心杭州飞培）",
       "company": "东方航空杭州飞行培训有限公司",
       "brand": "东方航空杭州飞行培训",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19qIFichhGK2FTKgd305OaF.png",
       "company_tags": [
         "soe",
         "listed"
@@ -4071,7 +4458,7 @@
       ],
       "posted_at": "2026-12-08T20:56:49.643000",
       "first_seen_at": "2026-12-09T20:31:15.754746",
-      "last_seen_at": "2026-12-20T20:12:23.356984"
+      "last_seen_at": "2026-12-21T20:26:22.871382"
     },
     {
       "id": 1199467,
@@ -4137,7 +4524,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:34:53.788918",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1199466,
@@ -4194,7 +4581,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:34:53.788918",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1199465,
@@ -4258,14 +4645,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:34:53.788918",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1199215,
       "title": "新能源工程师",
       "company": "中国电建集团贵阳勘测设计研究院有限公司",
       "brand": "中国电建",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/U7Pj91XhoCk2FA10G4bEFwT.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KrSe1GBOGu3iYy0Ir5Zib.png",
       "company_tags": [
         "soe",
         "listed"
@@ -4317,14 +4704,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:27:01.980134",
-      "last_seen_at": "2026-12-20T19:20:12.303644"
+      "last_seen_at": "2026-12-21T19:20:28.424455"
     },
     {
       "id": 1199199,
       "title": "预算员",
       "company": "中冶宝钢技术服务有限公司重庆分公司",
       "brand": "中冶宝钢技术服务有限公司重庆分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Je9Gw2i8Qpz2chDQmuQmx6.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/S5sGE2mikjR3FhSvT3JhTKs.png",
       "company_tags": [
         "listed"
       ],
@@ -4366,7 +4753,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:26:28.581868",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1198879,
@@ -4424,7 +4811,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:08:32.565142",
-      "last_seen_at": "2026-12-20T19:07:50.693457"
+      "last_seen_at": "2026-12-21T19:07:59.413136"
     },
     {
       "id": 1198768,
@@ -4482,7 +4869,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:04:52.741196",
-      "last_seen_at": "2026-12-20T19:06:28.451678"
+      "last_seen_at": "2026-12-21T19:05:08.707749"
     },
     {
       "id": 1197053,
@@ -4543,7 +4930,7 @@
       "skills": [],
       "posted_at": "2026-12-08T07:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1196986,
@@ -4604,7 +4991,7 @@
       "skills": [],
       "posted_at": "2026-12-08T07:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1197177,
@@ -4657,7 +5044,7 @@
       ],
       "posted_at": "2026-12-08T02:37:45",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-20T19:22:56.186279"
+      "last_seen_at": "2026-12-21T19:23:23.558929"
     },
     {
       "id": 1196829,
@@ -4725,7 +5112,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:11:21",
       "first_seen_at": "2026-12-08T19:25:52.519041",
-      "last_seen_at": "2026-12-20T19:18:59.331311"
+      "last_seen_at": "2026-12-21T19:19:05.644623"
     },
     {
       "id": 1196427,
@@ -4780,7 +5167,7 @@
       ],
       "posted_at": "2026-12-07T16:27:44",
       "first_seen_at": "2026-12-08T19:05:06.870320",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1197051,
@@ -4835,7 +5222,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1196984,
@@ -4890,7 +5277,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1196873,
@@ -4948,7 +5335,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:26:18.624301",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1196478,
@@ -5004,7 +5391,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:09.859146",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1195737,
@@ -5050,7 +5437,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:29:00",
       "first_seen_at": "2026-12-07T20:55:22.067718",
-      "last_seen_at": "2026-12-20T20:51:00.288385"
+      "last_seen_at": "2026-12-21T20:51:04.740119"
     },
     {
       "id": 1194675,
@@ -5103,7 +5490,7 @@
       ],
       "posted_at": "2026-12-07T01:06:16",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194352,
@@ -5154,7 +5541,7 @@
       ],
       "posted_at": "2026-12-07T01:06:16",
       "first_seen_at": "2026-12-07T19:08:07.049129",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1194676,
@@ -5207,7 +5594,7 @@
       ],
       "posted_at": "2026-12-07T01:03:05",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194353,
@@ -5258,7 +5645,7 @@
       ],
       "posted_at": "2026-12-07T01:03:05",
       "first_seen_at": "2026-12-07T19:08:07.049129",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1194291,
@@ -5317,7 +5704,7 @@
       ],
       "posted_at": "2026-12-07T01:00:32",
       "first_seen_at": "2026-12-07T19:04:51.047147",
-      "last_seen_at": "2026-12-20T19:06:28.451678"
+      "last_seen_at": "2026-12-21T19:05:08.707749"
     },
     {
       "id": 1194677,
@@ -5370,7 +5757,7 @@
       ],
       "posted_at": "2026-12-07T01:00:09",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194668,
@@ -5424,7 +5811,7 @@
       ],
       "posted_at": "2026-12-07T00:30:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194350,
@@ -5476,54 +5863,7 @@
       ],
       "posted_at": "2026-12-07T00:30:00",
       "first_seen_at": "2026-12-07T19:08:07.049129",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
-    },
-    {
-      "id": 1194499,
-      "title": "Graduate Project Manager",
-      "company": "凯谛思",
-      "brand": "凯谛思",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1iwdh44udPRI10SjNW3k7weK.png",
-      "company_tags": [],
-      "url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46412",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-06T17:27:02",
-      "first_seen_at": "2026-12-07T19:17:06.317596",
-      "last_seen_at": "2026-12-20T19:12:27.264528"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1194689,
@@ -5621,7 +5961,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:56.024745",
-      "last_seen_at": "2026-12-20T19:20:19.370471"
+      "last_seen_at": "2026-12-21T19:20:35.120625"
     },
     {
       "id": 1194639,
@@ -5670,7 +6010,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194635,
@@ -5719,7 +6059,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194634,
@@ -5769,7 +6109,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194632,
@@ -5817,7 +6157,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1194608,
@@ -5913,7 +6253,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:25:52.431460",
-      "last_seen_at": "2026-12-20T19:18:59.331311"
+      "last_seen_at": "2026-12-21T19:19:05.644623"
     },
     {
       "id": 1194593,
@@ -6011,7 +6351,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:23:10.799224",
-      "last_seen_at": "2026-12-20T19:17:18.664183"
+      "last_seen_at": "2026-12-21T19:17:29.387048"
     },
     {
       "id": 1194340,
@@ -6065,7 +6405,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:08:07.049129",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1194106,
@@ -6119,7 +6459,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-06T21:25:44.263761",
-      "last_seen_at": "2026-12-20T19:47:17.365638"
+      "last_seen_at": "2026-12-21T20:44:59.635549"
     },
     {
       "id": 1194030,
@@ -6176,7 +6516,7 @@
       ],
       "posted_at": "2026-12-05T07:29:48",
       "first_seen_at": "2026-12-06T19:29:08.639692",
-      "last_seen_at": "2026-12-20T22:14:53.288088"
+      "last_seen_at": "2026-12-21T22:16:40.987597"
     },
     {
       "id": 1197061,
@@ -6223,7 +6563,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1196995,
@@ -6270,7 +6610,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1194801,
@@ -6315,7 +6655,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1194721,
@@ -6360,14 +6700,14 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1192280,
       "title": "2027届校招天航局生态环保院测绘技术岗(J49470)",
       "company": "中交（天津）生态环保设计研究院有限公司",
       "brand": "中交生态环保设计研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6430,7 +6770,7 @@
       ],
       "posted_at": "2026-12-04T12:27:41",
       "first_seen_at": "2026-12-04T19:43:51.617354",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1192826,
@@ -6475,7 +6815,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1192816,
@@ -6527,14 +6867,14 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1191809,
       "title": "防腐保温管理（校招-海外岗）",
       "company": "中国化学工程第七建设有限公司",
       "brand": "中国化学工程第七建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2MPhlu4cf2d62D4Uex2WklTl.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229941960641610587",
       "status": "open",
@@ -6589,14 +6929,14 @@
       ],
       "posted_at": "2026-12-04T07:08:02",
       "first_seen_at": "2026-12-04T19:08:14.492581",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1191810,
       "title": "仪表技术（校招-海外岗）",
       "company": "中国化学工程第七建设有限公司",
       "brand": "中国化学工程第七建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2MPhlu4cf2d62D4Uex2WklTl.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229941914638484317",
       "status": "open",
@@ -6645,14 +6985,14 @@
       ],
       "posted_at": "2026-12-04T07:07:34",
       "first_seen_at": "2026-12-04T19:08:14.492581",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1191811,
       "title": "电气技术（校招-海外岗）",
       "company": "中国化学工程第七建设有限公司",
       "brand": "中国化学工程第七建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2MPhlu4cf2d62D4Uex2WklTl.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229941865363800925",
       "status": "open",
@@ -6715,7 +7055,7 @@
       ],
       "posted_at": "2026-12-04T07:07:03",
       "first_seen_at": "2026-12-04T19:08:14.492581",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1192507,
@@ -6769,7 +7109,7 @@
       "skills": [],
       "posted_at": "2026-12-04T01:07:56",
       "first_seen_at": "2026-12-04T20:11:27.063840",
-      "last_seen_at": "2026-12-20T20:27:05.319199"
+      "last_seen_at": "2026-12-21T20:30:37.256264"
     },
     {
       "id": 1191820,
@@ -6810,7 +7150,7 @@
       "skills": [],
       "posted_at": "2026-12-04T01:00:00",
       "first_seen_at": "2026-12-04T19:08:29.264063",
-      "last_seen_at": "2026-12-20T19:07:27.125950"
+      "last_seen_at": "2026-12-21T19:07:08.179777"
     },
     {
       "id": 1191817,
@@ -6854,7 +7194,7 @@
       ],
       "posted_at": "2026-12-04T01:00:00",
       "first_seen_at": "2026-12-04T19:08:29.264063",
-      "last_seen_at": "2026-12-20T19:07:27.125950"
+      "last_seen_at": "2026-12-21T19:07:08.179777"
     },
     {
       "id": 1191816,
@@ -6897,7 +7237,7 @@
       ],
       "posted_at": "2026-12-04T01:00:00",
       "first_seen_at": "2026-12-04T19:08:29.264063",
-      "last_seen_at": "2026-12-20T19:07:27.125950"
+      "last_seen_at": "2026-12-21T19:07:08.179777"
     },
     {
       "id": 1191815,
@@ -6943,7 +7283,7 @@
       ],
       "posted_at": "2026-12-04T01:00:00",
       "first_seen_at": "2026-12-04T19:08:29.264063",
-      "last_seen_at": "2026-12-20T19:07:27.125950"
+      "last_seen_at": "2026-12-21T19:07:08.179777"
     },
     {
       "id": 1192676,
@@ -6999,7 +7339,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1192189,
@@ -7062,7 +7402,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:34:57.282768",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1192188,
@@ -7118,7 +7458,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:34:57.282768",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1192075,
@@ -7161,7 +7501,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1192074,
@@ -7204,14 +7544,14 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1192070,
       "title": "现场安全管理岗",
       "company": "中建四局建设发展有限公司",
       "brand": "中建四局建设发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ipxCDnJN3Q1rFE6R4jWhk0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -7266,7 +7606,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1192069,
@@ -7322,7 +7662,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1191805,
@@ -7363,7 +7703,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:08:10.239346",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1191804,
@@ -7404,7 +7744,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:08:10.239346",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1191802,
@@ -7453,14 +7793,14 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:08:10.239346",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1191800,
       "title": "现场安全管理岗",
       "company": "中建四局建设发展有限公司",
       "brand": "中建四局建设发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ipxCDnJN3Q1rFE6R4jWhk0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229915752163967839",
       "status": "open",
@@ -7513,7 +7853,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:08:10.239346",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1189007,
@@ -7569,7 +7909,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188887,
@@ -7623,7 +7963,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188885,
@@ -7675,7 +8015,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1185638,
@@ -7725,7 +8065,7 @@
       "skills": [],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1185631,
@@ -7780,7 +8120,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1184021,
@@ -7830,7 +8170,7 @@
       "skills": [],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-20T19:06:58.822804"
+      "last_seen_at": "2026-12-21T19:05:46.353096"
     },
     {
       "id": 1184013,
@@ -7891,7 +8231,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-20T19:06:58.822804"
+      "last_seen_at": "2026-12-21T19:05:46.353096"
     },
     {
       "id": 1185674,
@@ -7932,14 +8272,14 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1184499,
       "title": "安全管理岗",
       "company": "中国化学工程第四建设有限公司",
       "brand": "中国化学工程第四建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44lw7j7TJcehJgWc3dfATc.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229665482574139385",
       "status": "open",
@@ -7990,7 +8330,7 @@
       ],
       "posted_at": "2026-12-02T09:21:21",
       "first_seen_at": "2026-12-03T16:09:58.132416",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1186201,
@@ -8057,14 +8397,14 @@
       ],
       "posted_at": "2026-12-02T07:23:35",
       "first_seen_at": "2026-12-03T16:37:54.334050",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1186459,
       "title": "2027届校招中交华南建设工程技术岗(J49451)",
       "company": "中交华南建设发展有限公司",
       "brand": "中交华南建设发展",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -8122,7 +8462,7 @@
       ],
       "posted_at": "2026-12-02T03:20:28",
       "first_seen_at": "2026-12-03T16:47:35.922378",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1185944,
@@ -8177,7 +8517,7 @@
       ],
       "posted_at": "2026-12-02T02:48:32",
       "first_seen_at": "2026-12-03T16:32:29.075253",
-      "last_seen_at": "2026-12-20T19:57:09.234208"
+      "last_seen_at": "2026-12-21T19:59:14.507663"
     },
     {
       "id": 1186783,
@@ -8236,7 +8576,7 @@
       ],
       "posted_at": "2026-12-01T06:46:18",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1185205,
@@ -8301,7 +8641,7 @@
       ],
       "posted_at": "2026-11-30T19:39:40.493000",
       "first_seen_at": "2026-12-03T16:20:36.120156",
-      "last_seen_at": "2026-12-20T19:13:23.686881"
+      "last_seen_at": "2026-12-21T19:15:31.833997"
     },
     {
       "id": 1182730,
@@ -8354,7 +8694,7 @@
       "skills": [],
       "posted_at": "2026-11-30T17:51:40",
       "first_seen_at": "2026-11-30T21:10:18.734486",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1182307,
@@ -8407,7 +8747,7 @@
       "skills": [],
       "posted_at": "2026-11-30T17:51:40",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182731,
@@ -8462,7 +8802,7 @@
       "skills": [],
       "posted_at": "2026-11-30T17:50:49",
       "first_seen_at": "2026-11-30T21:10:18.734486",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1182732,
@@ -8515,7 +8855,7 @@
       "skills": [],
       "posted_at": "2026-11-30T17:47:30",
       "first_seen_at": "2026-11-30T21:10:18.734486",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1183092,
@@ -8808,7 +9148,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:16:47",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182317,
@@ -8862,7 +9202,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:16:18",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182318,
@@ -8914,7 +9254,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:15:52",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182319,
@@ -8969,7 +9309,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:15:29",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182320,
@@ -9011,7 +9351,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:15:01",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1185834,
@@ -9068,7 +9408,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1185827,
@@ -9131,14 +9471,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1185737,
       "title": "暖通设计及余热研究岗",
       "company": "中煤科工集团北京华宇工程有限公司",
       "brand": "中煤科工集团北京华宇工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -9194,14 +9534,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1185736,
       "title": "总图运输设计岗",
       "company": "中煤科工集团北京华宇工程有限公司",
       "brand": "中煤科工集团北京华宇工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "listed"
       ],
@@ -9247,14 +9587,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1184059,
       "title": "暖通设计及余热研究岗",
       "company": "中煤科工集团北京华宇工程有限公司",
       "brand": "中煤科工集团北京华宇工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "soe"
       ],
@@ -9312,14 +9652,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-20T19:06:58.822804"
+      "last_seen_at": "2026-12-21T19:05:46.353096"
     },
     {
       "id": 1184057,
       "title": "总图运输设计岗",
       "company": "中煤科工集团北京华宇工程有限公司",
       "brand": "中煤科工集团北京华宇工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F2nbK4cfuv52ANBoS21VbY5.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HRGVmbIAbK3pECQBO55Vo.png",
       "company_tags": [
         "soe"
       ],
@@ -9366,7 +9706,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-20T19:06:58.822804"
+      "last_seen_at": "2026-12-21T19:05:46.353096"
     },
     {
       "id": 1182724,
@@ -9422,7 +9762,7 @@
       "skills": [],
       "posted_at": "2026-11-30T15:05:05",
       "first_seen_at": "2026-11-30T21:10:18.734486",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1182295,
@@ -9478,7 +9818,7 @@
       "skills": [],
       "posted_at": "2026-11-30T15:05:05",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182719,
@@ -9533,7 +9873,7 @@
       "skills": [],
       "posted_at": "2026-11-30T15:04:14",
       "first_seen_at": "2026-11-30T21:10:18.734486",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1182285,
@@ -9588,7 +9928,7 @@
       "skills": [],
       "posted_at": "2026-11-30T15:04:14",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182720,
@@ -9643,14 +9983,14 @@
       "skills": [],
       "posted_at": "2026-11-30T15:03:46",
       "first_seen_at": "2026-11-30T21:10:18.734486",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1180337,
       "title": "国际工程计划控制工程师岗",
       "company": "中国石油工程建设有限公司华北分公司",
       "brand": "中国石油工程建设有限公司华北分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gpRDM4oFdII4gdgnO2fND57.png",
       "company_tags": [
         "listed"
       ],
@@ -9705,7 +10045,7 @@
       ],
       "posted_at": "2026-11-30T10:14:11",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180292,
@@ -9760,7 +10100,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180089,
@@ -9815,7 +10155,7 @@
       "skills": [],
       "posted_at": "2026-11-29T11:53:37",
       "first_seen_at": "2026-11-29T22:17:06.850503",
-      "last_seen_at": "2026-12-20T20:33:11.904236"
+      "last_seen_at": "2026-12-21T20:36:47.319782"
     },
     {
       "id": 1180081,
@@ -9870,7 +10210,7 @@
       "skills": [],
       "posted_at": "2026-11-29T11:53:37",
       "first_seen_at": "2026-11-29T22:16:02.989049",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1182741,
@@ -9917,7 +10257,7 @@
       ],
       "posted_at": "2026-11-27T15:15:14",
       "first_seen_at": "2026-11-30T21:10:18.734486",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1182335,
@@ -9964,7 +10304,7 @@
       ],
       "posted_at": "2026-11-27T15:15:14",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1178919,
@@ -10011,7 +10351,7 @@
       ],
       "posted_at": "2026-11-27T10:24:04",
       "first_seen_at": "2026-11-27T22:00:47.893849",
-      "last_seen_at": "2026-12-20T20:33:11.904236"
+      "last_seen_at": "2026-12-21T20:36:47.319782"
     },
     {
       "id": 1178911,
@@ -10058,7 +10398,7 @@
       ],
       "posted_at": "2026-11-27T10:24:04",
       "first_seen_at": "2026-11-27T22:00:44.502516",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1175536,
@@ -10115,7 +10455,7 @@
       ],
       "posted_at": "2026-11-27T10:17:46",
       "first_seen_at": "2026-11-26T21:02:25.268338",
-      "last_seen_at": "2026-12-20T19:06:58.822804"
+      "last_seen_at": "2026-12-21T19:05:46.353096"
     },
     {
       "id": 1175293,
@@ -10174,14 +10514,14 @@
       ],
       "posted_at": "2026-11-27T10:17:46",
       "first_seen_at": "2026-11-26T20:36:55.663444",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1182967,
       "title": "韧性防灾研发岗",
       "company": "中国城市发展规划设计咨询有限公司",
       "brand": "中国城市发展规划设计咨询",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2He30u4wQVcn2sINak1bAV61.ico",
       "company_tags": [
         "soe"
       ],
@@ -10235,14 +10575,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:21:36.629037",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1182965,
       "title": "助理规划师",
       "company": "中国城市发展规划设计咨询有限公司",
       "brand": "中国城市发展规划设计咨询",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2He30u4wQVcn2sINak1bAV61.ico",
       "company_tags": [
         "soe"
       ],
@@ -10293,14 +10633,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:21:36.629037",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1182964,
       "title": "助理建筑师",
       "company": "中国城市发展规划设计咨询有限公司",
       "brand": "中国城市发展规划设计咨询",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2He30u4wQVcn2sINak1bAV61.ico",
       "company_tags": [
         "soe"
       ],
@@ -10352,14 +10692,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:21:36.629037",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1175391,
       "title": "2027届校招一公局海威公司工程技术岗位(J49419)",
       "company": "中交一公局海威工程建设有限公司",
       "brand": "中交一公局海威工程建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -10402,14 +10742,14 @@
       "skills": [],
       "posted_at": "2026-11-26T15:33:48",
       "first_seen_at": "2026-11-26T20:41:09.531663",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1175387,
       "title": "2027届校招中交二公院隧道工程研发工程师（高性能材料方向）(J49415)",
       "company": "中交第二公路勘察设计研究院有限公司",
       "brand": "中交第二公路勘察设计研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -10457,7 +10797,7 @@
       "skills": [],
       "posted_at": "2026-11-26T11:14:03",
       "first_seen_at": "2026-11-26T20:41:09.531663",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1176023,
@@ -10515,7 +10855,7 @@
       ],
       "posted_at": "2026-11-26T10:44:42",
       "first_seen_at": "2026-11-26T22:03:26.546728",
-      "last_seen_at": "2026-12-20T20:33:11.904236"
+      "last_seen_at": "2026-12-21T20:36:47.319782"
     },
     {
       "id": 1176014,
@@ -10573,7 +10913,7 @@
       ],
       "posted_at": "2026-11-26T10:44:42",
       "first_seen_at": "2026-11-26T22:03:13.273926",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1175305,
@@ -10627,7 +10967,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:36:55.663444",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1175113,
@@ -10748,14 +11088,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1172666,
       "title": "电气工程师（校招）",
       "company": "中国建筑标准设计研究院有限公司",
       "brand": "中国建筑标准设计研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2He30u4wQVcn2sINak1bAV61.ico",
       "company_tags": [
         "soe"
       ],
@@ -10802,360 +11142,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-25T21:15:21.131072",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
-    },
-    {
-      "id": 1172565,
-      "title": "安全管理岗",
-      "company": "中冶天工集团有限公司",
-      "brand": "中冶天工集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://minmetals.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=288401",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "施工安全员",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "安全科学与工程类",
-        "安全工程"
-      ],
-      "graduation_requirement": "2027届本、硕毕业生，毕业时能取得毕业证和学位证。",
-      "major_requirement": "研究生专业要求：安全科学与工程、矿业工程（矿山安全方向）、安全工程等。本科生专业要求：安全工程、安全管理等。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-25T15:22:09",
-      "first_seen_at": "2026-11-25T21:03:55.446837",
-      "last_seen_at": "2026-12-20T19:20:03.378818"
-    },
-    {
-      "id": 1171940,
-      "title": "项目管理",
-      "company": "北京航天华盛科贸发展有限公司",
-      "brand": "北京航天华盛科贸发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228637434907201243",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "建筑施工项目经理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "自动化"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "自动化等工科相关专业，具备基础工程常识，了解工程项目基本流程。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 15000,
-      "salary_max": 18000,
-      "skills": [
-        "基础工程常识",
-        "工程项目基本流程",
-        "沟通协调能力",
-        "基础工程图纸"
-      ],
-      "posted_at": "2026-11-25T15:08:30",
-      "first_seen_at": "2026-11-25T20:24:55.682197",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
-    },
-    {
-      "id": 1172566,
-      "title": "机电技术岗",
-      "company": "中冶天工集团有限公司",
-      "brand": "中冶天工集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://minmetals.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=288301",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "施工员",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械工程",
-        "机械设计制造及其自动化",
-        "机械电子工程",
-        "电气工程及其自动化",
-        "建筑电气与智能化"
-      ],
-      "graduation_requirement": "2027届本、硕毕业生，毕业时能取得毕业证和学位证。",
-      "major_requirement": "研究生专业要求：电气工程、机械工程、机电工程、建筑电气与智能化、供热、供燃气、通风及空调工程等。本科生专业要求：电气工程及其自动化、机械工程、机械设计制造及其自动化、机械电子工程等。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-25T14:58:58",
-      "first_seen_at": "2026-11-25T21:03:55.446837",
-      "last_seen_at": "2026-12-20T19:20:03.378818"
-    },
-    {
-      "id": 1172552,
-      "title": "机电技术岗",
-      "company": "中冶天工集团有限公司",
-      "brand": "中冶天工集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=288301",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "建筑/规划设计",
-      "category_l3": "建筑机电工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械工程",
-        "机械设计制造及其自动化",
-        "机械电子工程",
-        "电气工程及其自动化",
-        "建筑电气与智能化"
-      ],
-      "graduation_requirement": "2027届本、硕毕业生，毕业时能取得毕业证和学位证。",
-      "major_requirement": "研究生专业要求：电气工程、机械工程、机电工程、建筑电气与智能化、供热、供燃气、通风及空调工程等。本科生专业要求：电气工程及其自动化、机械工程、机械设计制造及其自动化、机械电子工程等。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-25T14:58:58",
-      "first_seen_at": "2026-11-25T21:01:25.415891",
-      "last_seen_at": "2026-12-20T19:10:46.880808"
-    },
-    {
-      "id": 1173120,
-      "title": "之家-项目管理中心-不动产土建工程师岗【2027届】(J90929)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=a7846bdc-f4c2-4f5a-9069-2d6074ac3440",
-      "status": "open",
-      "cities": [
-        "深圳",
-        "成都",
-        "南通",
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        },
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南通"
-        },
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "施工员",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "土木工程",
-        "工程管理"
-      ],
-      "graduation_requirement": "之家-项目管理中心-不动产土建工程师岗【2027届】(J90929)",
-      "major_requirement": "硕士及以上学历，工程管理、土木工程、建筑工程等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "建筑施工及工程管理基础知识",
-        "识图能力",
-        "Office办公软件",
-        "工程资料管理",
-        "沟通协调能力"
-      ],
-      "posted_at": "2026-11-25T14:12:51",
-      "first_seen_at": "2026-11-25T21:57:55.351566",
-      "last_seen_at": "2026-12-20T20:54:48.040887"
-    },
-    {
-      "id": 1173119,
-      "title": "之家-项目管理中心-不动产机电工程师岗【2027届】(J90928)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=5b4bfb48-d89c-43d2-bf6d-05130d43482d",
-      "status": "open",
-      "cities": [
-        "南通",
-        "深圳",
-        "成都",
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南通"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        },
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        },
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "建筑施工项目经理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "电气工程及其自动化",
-        "自动化",
-        "建筑电气与智能化"
-      ],
-      "graduation_requirement": "之家-项目管理中心-不动产机电工程师岗【2027届】",
-      "major_requirement": "电气工程、自动化、建筑电气与智能化等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "供配电、照明、防雷接地、消防报警、楼宇自控、综合布线等相关系统及基本施工工艺",
-        "施工现场管理、专业协调及计划管理能力"
-      ],
-      "posted_at": "2026-11-25T14:12:51",
-      "first_seen_at": "2026-11-25T21:57:55.351566",
-      "last_seen_at": "2026-12-20T20:54:48.040887"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     }
   ]
 }
